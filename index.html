@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Греческий салат — Классический рецепт</title>
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background-color: #f4f8f5;
+        color: #2d3748;
+        line-height: 1.6;
+      }
+
+      .container {
+        max-width: 800px;
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+
+      /* Шапка */
+      .site-header {
+        background-color: #2f855a;
+        color: white;
+        padding: 20px 0;
+        margin-bottom: 30px;
+      }
+
+      .site-header .container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+      }
+
+      .site-header nav a {
+        color: white;
+        text-decoration: none;
+        margin-left: 15px;
+        font-weight: 500;
+      }
+
+      .site-header nav a:hover {
+        text-decoration: underline;
+      }
+
+      /* Основной блок */
+      .hero {
+        text-align: center;
+        margin-bottom: 30px;
+      }
+
+      .hero h2 {
+        font-size: 2rem;
+        color: #22543d;
+      }
+
+      .subtitle {
+        color: #4a5568;
+        margin-bottom: 20px;
+      }
+
+      .salad-img {
+        width: 100%;
+        max-height: 400px;
+        object-fit: cover;
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      }
+
+      /* Карточки */
+      .card {
+        background: white;
+        padding: 25px;
+        border-radius: 12px;
+        margin-bottom: 25px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+      }
+
+      .card h3 {
+        color: #2f855a;
+        margin-bottom: 15px;
+        border-bottom: 2px solid #e2e8f0;
+        padding-bottom: 8px;
+      }
+
+      ul,
+      ol {
+        padding-left: 20px;
+      }
+
+      li {
+        margin-bottom: 8px;
+      }
+
+      /* Подвал */
+      .site-footer {
+        background-color: #22543d;
+        color: #e2e8f0;
+        text-align: center;
+        padding: 20px 0;
+        margin-top: 40px;
+        font-size: 0.9rem;
+      }
+
+      .ssi-info {
+        font-size: 0.8rem;
+        color: #a0aec0;
+        margin-top: 5px;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <h1>🥗 Салатная мастерская</h1>
+        <nav>
+          <a href="#ingredients">Ингредиенты</a>
+          <a href="#steps">Приготовление</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <h2>Классический Греческий салат</h2>
+        <p class="subtitle">Свежий, яркий и полезный салат за 10 минут.</p>
+        <img
+          src="https://unsplash.com"
+          alt="Греческий салат"
+          class="salad-img"
+        />
+      </section>
+
+      <section id="ingredients" class="card">
+        <h3>Ингредиенты (на 2 порции)</h3>
+        <ul>
+          <li>Помидоры спелые — 2 шт.</li>
+          <li>Огурец свежий — 1 шт.</li>
+          <li>Перец сладкий — 1 шт.</li>
+          <li>Сыр Фета — 100 г</li>
+          <li>Маслины без косточек — 50 г</li>
+          <li>Красный лук — ½ головки</li>
+          <li>Оливковое масло, орегано и соль — по вкусу</li>
+        </ul>
+      </section>
+
+      <section id="steps" class="card">
+        <h3>Пошаговое приготовление</h3>
+        <ol>
+          <li>Нарежьте помидоры, огурцы и сладкий перец крупными кусочками.</li>
+          <li>Нашинкуйте красный лук тонкими полукольцами.</li>
+          <li>Сложите овощи в глубокую миску, добавьте целые маслины.</li>
+          <li>
+            Посолите, посыпьте сушёным орегано и полейте оливковым маслом.
+          </li>
+          <li>Аккуратно перемешайте, а сверху выложите кубики сыра Фета.</li>
+        </ol>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© 2026 Салатная мастерская. Готовим вкусно и быстро.</p>
+        <!-- Директивы SSI для вывода серверной даты и имени файла -->
+        <!--#config timefmt="%d.%m.%Y %H:%M" -->
+        <p class="ssi-info">
+          Файл:
+          <!--#echo var="DOCUMENT_NAME" -->
+          | Обновлено сервером:
+          <!--#echo var="DATE_LOCAL" -->
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
